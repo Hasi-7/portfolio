@@ -1,0 +1,748 @@
+{
+  "rows": [
+    {
+      "slug": "drone-motor-diagnostics",
+      "group": 0,
+      "title": "Drone motor diagnostics",
+      "meta": "Praxis II · D.Vision Aerials",
+      "summary": "Our partner held his drone to his ear before flying. We built a bench test that compared the sound of each motor with a healthy reference.",
+      "role": "I built the sound-dampening enclosure, helped coordinate the prototype tests, revised the desktop interface and helped write our verification procedures.",
+      "sections": [
+        [
+          "Choosing what to test",
+          "The brief covered pre-flight checks. As a team, we compared four directions by cost, feasibility and what we could verify. Motor faults gave us a focused question and a habit we could observe. We then compared ways of measuring the motor, including sound, vibration and electrical signals."
+        ],
+        [
+          "One motor at a time",
+          "We recorded the motors separately. The app used frequency analysis, including Welch power spectral density, to compare a sample with a healthy recording. Keeping the other motors quiet gave the comparison a clearer starting point."
+        ],
+        [
+          "Checking the test itself",
+          "I investigated how flight-controller PID settings changed the output. We also repeated baseline recordings. The prototype returned a status in about three to four seconds of analysis. The result describes our prototype under test conditions."
+        ]
+      ],
+      "links": [
+        [
+          "Listen to Motor 1",
+          "audio"
+        ],
+        [
+          "Read the project poster",
+          "poster"
+        ],
+        [
+          "View my app commits",
+          "commits"
+        ],
+        [
+          "Explore the code",
+          "drone"
+        ]
+      ],
+      "aside": [
+        "Bench method",
+        "Record one motor",
+        "Compare frequency content",
+        "Review the status"
+      ],
+      "indexLine": "Praxis II · acoustic testing for D.Vision Aerials"
+    },
+    {
+      "slug": "spacecraft-rendezvous",
+      "group": 0,
+      "title": "Spacecraft rendezvous",
+      "meta": "Independent research · Python",
+      "summary": "A spacecraft in my simulator finished 19 centimetres from its target while moving past it at almost 12 metres per second. Closing the gap solved only half the problem.",
+      "role": "I wrote the simulator and optimizer, chose the baseline and validation tests, and investigated how solver tolerance changed the result.",
+      "sections": [
+        [
+          "Establish a baseline",
+          "I let both spacecraft coast for one hour. In the 1 km along-track case, the final separation was 2,568.4 m and relative speed was 2.011 m/s. That gave each two-burn plan the same reference."
+        ],
+        [
+          "Change the objective",
+          "I tested 1,000 combinations of weights for burn cost, separation and relative speed, then selected four for validation. A position-heavy solution got within 0.188 m, with 11.829 m/s of relative speed. The overall-winning weights gave 16.0 m and 0.037 m/s on that case."
+        ],
+        [
+          "Test what generalizes",
+          "I tried seven starting states. The best weights met both criteria in two cases. Re-running the same winning burn plan at tighter integration tolerances changed its 1 km result to 74.6 m and 0.039 m/s. That sensitivity belongs beside the headline result."
+        ]
+      ],
+      "links": [
+        [
+          "Read the draft report",
+          "report"
+        ],
+        [
+          "Explore the simulation",
+          "orbit"
+        ]
+      ],
+      "aside": [
+        "Validation threshold",
+        "Separation ≤ 1,000 m",
+        "Relative speed ≤ 1 m/s",
+        "Both required in one run"
+      ],
+      "indexLine": "Independent Python simulation · two-burn optimization"
+    },
+    {
+      "slug": "simulated-robotic-hand",
+      "group": 0,
+      "title": "A robotic hand that follows mine",
+      "meta": "U of T Humanoid Robotics · controls",
+      "summary": "I got a simulated robotic hand to follow my hand through a camera. Opening and closing my fingers gives me an immediate way to see what the controller thinks I did.",
+      "role": "I built the computer-vision hand controller and connected it to the simulated hand.",
+      "sections": [
+        [
+          "From gesture to motion",
+          "The camera captures my hand. The controller interprets its pose and passes a command to the simulated hand. I can compare the movement I intended with the movement on screen."
+        ],
+        [
+          "Where the work stands",
+          "The camera-to-simulation loop is working. The next question I want to test is which movements the mapping reproduces consistently. Physical-hand behaviour is still an open question."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Working demo",
+        "Camera input",
+        "Hand-pose estimate",
+        "Simulated hand"
+      ],
+      "indexLine": "U of T Humanoid Robotics · vision-based control"
+    },
+    {
+      "slug": "whiteboard-roller",
+      "group": 0,
+      "title": "Whiteboard roller support",
+      "meta": "Praxis I · human-centred design",
+      "summary": "A left-handed writer can drag a wrist through a line of fresh marker ink. Our team designed a wrist-mounted roller support for the Engineering Science common room.",
+      "role": "I contributed to user research, mechanism evaluation and prototype testing, with a focus on the writer’s hand position.",
+      "sections": [
+        [
+          "Watch the hand",
+          "The useful design constraint was the path of the wrist across the board. Preventing a smudge meant supporting a natural writing posture while keeping the hand clear of fresh ink."
+        ],
+        [
+          "Try the mechanism",
+          "We evaluated prototypes for how the support moved against the board and how it felt to use. The wrist-mounted roller became the design we documented in the team report."
+        ]
+      ],
+      "links": [
+        [
+          "Read the team report",
+          "roller"
+        ]
+      ],
+      "aside": [
+        "Design criteria",
+        "Clear fresh ink",
+        "Support the wrist",
+        "Allow lateral movement"
+      ],
+      "indexLine": "Praxis I · left-handed writing and prototype tests"
+    },
+    {
+      "slug": "structural-bridge",
+      "group": 0,
+      "title": "Structural bridge design",
+      "meta": "CIV102 · structural analysis",
+      "summary": "Our four-person team designed a model bridge within limits on materials, geometry and load. The physical bridge passed the required weight test.",
+      "role": "I worked with the team on the MATLAB analysis, design iterations and evaluation of possible failure modes.",
+      "sections": [
+        [
+          "Choose a section",
+          "Changing the cross-section changed how the limited material carried load. We compared design options in MATLAB and used the predicted failure modes to guide the next iteration."
+        ],
+        [
+          "Build and load",
+          "We built the selected geometry and put the finished bridge through the course load test. The pass gave us a physical check on the assumptions behind the design."
+        ]
+      ],
+      "links": [
+        [
+          "See the bridge in my earlier portfolio",
+          "early"
+        ]
+      ],
+      "aside": [
+        "Design sequence",
+        "Model cross-sections",
+        "Compare failure modes",
+        "Load-test the build"
+      ],
+      "indexLine": "CIV102 · structural analysis and load testing"
+    },
+    {
+      "slug": "cognitivesense",
+      "group": 1,
+      "title": "CognitiveSense",
+      "meta": "GenAI Genesis · 2026",
+      "summary": "We built a smart-mirror prototype that responded to visible cues associated with fatigue and distraction. I led the Raspberry Pi implementation, from streaming camera input to the mirror display.",
+      "role": "I owned device streaming and hardware-facing display integration. I also helped plan how the shared backend would serve the desktop and mirror experiences.",
+      "sections": [
+        [
+          "Make the mirror part of the system",
+          "The mirror needed to capture an input, exchange data with the processing workflow and display feedback on the device. That made the Raspberry Pi integration central to the demo."
+        ],
+        [
+          "What the demo showed",
+          "Our team connected a MediaPipe-based vision workflow with the mirror and a backend using FastAPI and Docker. The result was a working hackathon demonstration of the feedback loop."
+        ]
+      ],
+      "links": [
+        [
+          "See the hackathon submission",
+          "cognitive"
+        ],
+        [
+          "Explore the repository",
+          "cgcode"
+        ]
+      ],
+      "aside": [
+        "Mirror data path",
+        "Camera on the device",
+        "Shared vision workflow",
+        "Feedback on the mirror"
+      ],
+      "indexLine": "GenAI Genesis · smart-mirror streaming and display"
+    },
+    {
+      "slug": "thegreatlockin",
+      "group": 1,
+      "title": "TheGreatLockIn",
+      "meta": "NewHacks · 2025",
+      "summary": "We made a focus-planning app that places events into a weekly calendar. My part was making those events appear where the user expected them.",
+      "role": "I helped design the frontend in Figma, built React components and debugged event placement in the calendar view.",
+      "sections": [
+        [
+          "Make the week readable",
+          "The team connected planning and calendar features. The frontend needed to make a new event easy to locate in the context of the rest of the week."
+        ],
+        [
+          "Trace an event onto the screen",
+          "I worked through how calendar data reached the React view and corrected placement problems. The week view was our visible check that the flow had worked."
+        ]
+      ],
+      "links": [
+        [
+          "See the NewHacks demo",
+          "lockin"
+        ]
+      ],
+      "aside": [
+        "My part",
+        "Figma layouts",
+        "React components",
+        "Calendar debugging"
+      ],
+      "indexLine": "NewHacks · React frontend and calendar debugging"
+    },
+    {
+      "slug": "anonify",
+      "group": 1,
+      "title": "Anonify",
+      "meta": "HuskyHack · privacy tooling",
+      "summary": "What happens when someone wants to attend an event without appearing in its photo gallery? Our team prototyped a way for attendees to opt out of identifiable event photos.",
+      "role": "I worked on Anonify as part of the hackathon team. The submission documents the shared prototype and its organizer and attendee flows.",
+      "sections": [
+        [
+          "An opt-out the organizer can act on",
+          "An attendee joins an event and supplies a reference photo when opting out. The organizer can apply that preference to event images through the dashboard."
+        ],
+        [
+          "Keep the edit across reloads",
+          "The prototype tied redacted images to stored event and preference data. Persistence mattered because a photo could return to the gallery on a later visit."
+        ]
+      ],
+      "links": [
+        [
+          "See the team demo",
+          "anon"
+        ],
+        [
+          "Explore the code",
+          "anoncode"
+        ]
+      ],
+      "aside": [
+        "Two views",
+        "Attendee opt-out",
+        "Organizer review",
+        "Redacted event images"
+      ],
+      "indexLine": "HuskyHack · event-photo redaction"
+    },
+    {
+      "slug": "yaqeen",
+      "group": 1,
+      "title": "Yaqeen",
+      "meta": "SPACE Hackathon · 2026",
+      "summary": "We built a tool for finding a scholar’s published Islamic rulings. The answer keeps its source attached, and the reader can compare where different scholars’ records address the same question.",
+      "role": "I led the backend, retrieval, dataset, testing and product framing. My teammates built the frontend.",
+      "sections": [
+        [
+          "Start with the source",
+          "I structured the ruling records with source and verification information. Retrieval filters by the selected scholar before matching the question to eligible records."
+        ],
+        [
+          "Design for a missing answer",
+          "When the available records do not support an answer, the backend can return “Not found.” I also implemented comparison across scholars and multilingual question handling."
+        ]
+      ],
+      "links": [
+        [
+          "View the team pitch",
+          "pitch"
+        ],
+        [
+          "Explore the retrieval code",
+          "yaq"
+        ]
+      ],
+      "aside": [
+        "Answer flow",
+        "Choose a scholar",
+        "Retrieve verified text",
+        "Return answer and source"
+      ],
+      "indexLine": "SPACE Hackathon · source-grounded Islamic rulings"
+    },
+    {
+      "slug": "i4-case-competition",
+      "group": 1,
+      "title": "I4 Case Competition",
+      "meta": "Waterloo Industry 4.0 · 2024",
+      "summary": "Our team won first place with a proposed process for extracting helium-3 on the Moon. We compared design choices using helium yield per dollar.",
+      "role": "I worked with the team on the proposed process and on presenting it through a 3D model.",
+      "sections": [
+        [
+          "Choose a basis for comparison",
+          "Yield alone would favour any design that extracted more helium. Comparing yield per dollar brought the cost of the proposed operation into the same decision."
+        ],
+        [
+          "Make the proposal inspectable",
+          "We presented a 3D model so the judges could follow the proposed process. The case competition awarded our team first place."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Team result",
+        "First place",
+        "June 2024",
+        "Lunar extraction concept"
+      ],
+      "indexLine": "First place · lunar helium-3 process design"
+    },
+    {
+      "slug": "useful-automation",
+      "group": 2,
+      "title": "Useful Automation",
+      "meta": "AI engineering intern · 2026",
+      "summary": "I designed tests to help the team decide when a personal AI assistant could be trusted to act on a user’s behalf.",
+      "role": "I set up isolated tests, defined pass criteria and wrote a validation report that tied findings to observed behaviour.",
+      "sections": [
+        [
+          "Define success before running the test",
+          "For each scenario I documented the user’s intent, the expected action and the evidence needed for a pass. Mock data made it possible to compare repeated runs."
+        ],
+        [
+          "Report what was tested",
+          "I separated completed scenarios from unexercised cases. The report gave the team a way to review observed behaviour and decide which integration issues needed another test."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Validation work",
+        "Define expected behaviour",
+        "Capture test evidence",
+        "Document unresolved cases"
+      ],
+      "indexLine": "AI engineering intern · agent validation"
+    },
+    {
+      "slug": "formula-racing",
+      "group": 2,
+      "title": "U of T Formula Racing",
+      "meta": "Driverless deep perception · 2025–26",
+      "summary": "I trained and evaluated classifiers for the driverless perception team. The most useful examples were often the ones the model got wrong.",
+      "role": "I worked with labelled sensor data, documented failure modes and contributed to inference optimization with NVIDIA DeepStream and TensorRT.",
+      "sections": [
+        [
+          "Read the mistakes",
+          "I reviewed classifier behaviour on labelled examples and documented where predictions failed. That gave our hardware, controls and software teammates concrete cases to discuss."
+        ],
+        [
+          "Consider the inference pipeline",
+          "Training was one part of the work. I also contributed to the team’s investigation of how inference could run efficiently in the driverless stack."
+        ]
+      ],
+      "links": [
+        [
+          "Explore the classifier repository",
+          "formula"
+        ]
+      ],
+      "aside": [
+        "Perception work",
+        "Train classifiers",
+        "Inspect misclassifications",
+        "Review inference options"
+      ],
+      "indexLine": "Driverless deep perception · classifier evaluation"
+    },
+    {
+      "slug": "white-sand",
+      "group": 2,
+      "title": "White Sand SRL",
+      "meta": "Quality assurance intern · May 2024–March 2025",
+      "summary": "I tested DataDive, a market analysis and listing tool for Amazon sellers. A large part of my job was turning a user’s report into a defect a developer could reproduce.",
+      "role": "I validated more than 100 releases, supported over 50 deployments and documented roughly 100 reproducible bugs in Jira.",
+      "sections": [
+        [
+          "Work backwards from a report",
+          "I investigated around 200 user-reported issues. I worked with developers and external data providers to narrow down whether a problem came from application behaviour or the underlying data."
+        ],
+        [
+          "Make a retest possible",
+          "Clear reproduction steps and expected results made it possible to check a fix against the original issue during release testing."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Release QA",
+        "100+ releases validated",
+        "50+ deployments supported",
+        "~100 Jira bugs documented"
+      ],
+      "indexLine": "Quality assurance intern · DataDive release testing"
+    },
+    {
+      "slug": "grid-3pl",
+      "group": 2,
+      "title": "Grid 3PL & Prep Services",
+      "meta": "Inventory manager · fulfillment operations",
+      "summary": "I tracked inventory and prepared shipments across ten Amazon seller accounts. Each spreadsheet entry had to correspond to goods we could locate, inspect and pack.",
+      "role": "I maintained the tracking sheets, checked incoming goods, labelled products and prepared protective packaging.",
+      "sections": [
+        [
+          "Receive and reconcile",
+          "I inspected goods and kept stock records organized by seller account. Keeping the record aligned with the physical items made the next shipment easier to prepare."
+        ],
+        [
+          "Prepare for the trip",
+          "The last part was physical. I labelled individual products and packed boxes to protect their contents in transit."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Inventory workflow",
+        "Receive and inspect",
+        "Track by seller",
+        "Label and pack"
+      ],
+      "indexLine": "Inventory manager · ten seller accounts"
+    },
+    {
+      "slug": "build-battle",
+      "group": 3,
+      "title": "Frosh Week Build Battle",
+      "meta": "U of T Engineering Society · co-chair",
+      "summary": "We designed a wooden record-player build for incoming engineering students. A prototype was only the start. We also had to make the build teachable across three sessions.",
+      "role": "I co-led planning and delivery, prepared CAD models and drawings, tested bearings and helped turn the assembly into instructions volunteers could use.",
+      "sections": [
+        [
+          "Design for the people assembling it",
+          "Bearing tests and assembly drawings helped us settle the build. We translated that work into kits, instructions and supervised tool stations for students who might be picking up a tool for the first time."
+        ],
+        [
+          "Run it in three sessions",
+          "My co-chair and I coordinated rooms, volunteers, kits, schedules and tool allocation. The event was designed for up to 350 students per session. That figure describes planned capacity."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "From prototype to event",
+        "Wooden record player",
+        "Bearing tests and CAD",
+        "Three build sessions"
+      ],
+      "indexLine": "Co-chair · wooden record-player build"
+    },
+    {
+      "slug": "shattered-fellowship",
+      "group": 3,
+      "title": "The Shattered Fellowship",
+      "meta": "SSICSIM · committee co-director",
+      "summary": "How do you give 22 characters different powers and still give everyone a reason to act? I co-designed a Lord of the Rings crisis committee around that question.",
+      "role": "I co-authored the 58-page background guide, helped balance the character roster and specified interactive-map requirements for a separate software team.",
+      "sections": [
+        [
+          "Balance the characters",
+          "We used a matrix to compare difficulty and influence across the 22 roles. It let us examine a character’s opportunities alongside everyone else’s, rather than treating each brief in isolation."
+        ],
+        [
+          "Translate rules into map behaviour",
+          "Movement, discovery, conflict and corruption all needed consequences delegates could understand. I specified what the map should track and what information each participant could see."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Committee design",
+        "22 characters",
+        "58-page team guide",
+        "Movement and discovery rules"
+      ],
+      "indexLine": "SSICSIM co-director · 22-character crisis committee"
+    },
+    {
+      "slug": "maple-model-un",
+      "group": 3,
+      "title": "Maple High School Model UN",
+      "meta": "Delegate affairs & technology · crisis director",
+      "summary": "I worked on both sides of the conference, helping delegates register and running the fictional Wizarding World crisis committee.",
+      "role": "I managed 150+ registrations, answered 50+ inquiries, maintained the conference website and wrote committee materials.",
+      "sections": [
+        [
+          "Before delegates arrived",
+          "I handled registration questions, kept the website current and resolved technical issues. Those tasks shaped what participants knew before they entered the room."
+        ],
+        [
+          "Inside the committee",
+          "As crisis director, I developed background and character material that delegates could use to make decisions. I also competed as a delegate, earning Outstanding Delegate at CANMUN 2024 and UTMUN 2025."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Conference operations",
+        "150+ registrations",
+        "50+ participant inquiries",
+        "Wizarding World crisis"
+      ],
+      "indexLine": "Delegate affairs, technology and crisis direction"
+    },
+    {
+      "slug": "intentions-for-infinity",
+      "group": 3,
+      "title": "Intentions for Infinity",
+      "meta": "Volunteer project manager · 2023–25",
+      "summary": "I helped organize school-wide events, food drives and fundraisers. The work often came down to making the day run when fewer volunteers arrived than expected.",
+      "role": "I coordinated event logistics, adjusted staffing and helped lead a food drive that raised over $10,000 as a team.",
+      "sections": [
+        [
+          "Organize around volunteers",
+          "We planned activities for a school community of more than 1,000 students. I helped cover staffing gaps and kept the remaining tasks moving during events."
+        ],
+        [
+          "A team fundraising result",
+          "Our food drive raised over $10,000. My contribution was the planning and coordination behind the event."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Volunteer work",
+        "School-wide events",
+        "Food-drive logistics",
+        "Volunteer coordination"
+      ],
+      "indexLine": "Volunteer project manager · food drives and events"
+    },
+    {
+      "slug": "programming-projects",
+      "group": 4,
+      "title": "Programming projects",
+      "meta": "Engineering Science · algorithms coursework",
+      "summary": "Five small programs gave me five different ways to frame a problem, from looking up the start of a word to finding a path through an image.",
+      "role": "I implemented these coursework projects in C and Python.",
+      "sections": [
+        [
+          "Ranked autocomplete",
+          "I used binary search in C to find the range of entries matching a prefix, then ranked the matching suggestions."
+        ],
+        [
+          "Seam carving",
+          "I used dynamic programming in C to find a low-energy seam through an image so its dimensions could be reduced."
+        ],
+        [
+          "Gomoku AI",
+          "I wrote a game-playing program that evaluates board patterns to choose a move."
+        ],
+        [
+          "Gamified simulation",
+          "I encoded the rules and state changes of a points-based simulation, then checked how the state evolved across sequences of actions."
+        ],
+        [
+          "Semantic similarity",
+          "I compared words using the contexts in which they appeared. The program used those representations to select a likely synonym."
+        ]
+      ],
+      "links": [
+        [
+          "Ranked autocomplete",
+          "autocomplete"
+        ],
+        [
+          "Gomoku AI",
+          "gomoku"
+        ],
+        [
+          "Gamified simulation",
+          "gamify"
+        ],
+        [
+          "Semantic similarity",
+          "semantic"
+        ]
+      ],
+      "aside": [
+        "Coursework collection",
+        "Search and ranking",
+        "Dynamic programming",
+        "Game and text algorithms"
+      ],
+      "indexLine": "Five programs in algorithms and data structures"
+    },
+    {
+      "slug": "w11-rear-wing",
+      "group": 4,
+      "title": "W11 rear-wing aerodynamics",
+      "meta": "High-school physics extended essay",
+      "summary": "I used a simplified model of the 2020 Mercedes W11 rear wing to explore how changing its angle could affect drag and estimated straight-line speed at Sakhir.",
+      "role": "I combined aerodynamic theory, geometric estimates and race data, then documented the assumptions that limited the comparison.",
+      "sections": [
+        [
+          "What I compared",
+          "I varied the rear-wing angle in the model and compared estimated drag and straight-line performance. The estimates depended on the geometry and operating assumptions I chose."
+        ],
+        [
+          "What stayed with me",
+          "This was an early exercise in asking how far a simplified model could take me. The trade-off between cornering grip and straight-line speed still interests me when I watch endurance racing."
+        ]
+      ],
+      "links": [],
+      "aside": [
+        "Earlier work",
+        "Physics extended essay",
+        "Simplified wing model",
+        "Estimated straight-line speed"
+      ],
+      "indexLine": "High-school physics extended essay"
+    }
+  ],
+  "categories": [
+    "Engineering & research",
+    "Hackathons & competitions",
+    "Experience",
+    "Leadership",
+    "Coursework & earlier work"
+  ],
+  "groups": [
+    "engineering",
+    "hackathons",
+    "experience",
+    "leadership",
+    "coursework"
+  ],
+  "home": {
+    "title": "Can you hear a motor fault?",
+    "intro": "Our partner at D.Vision Aerials held his drone to his ear before flying. Our Praxis II team turned that listening habit into a repeatable test for motor faults.",
+    "choice": "We compared four possible directions by cost, feasibility and what we could verify. We chose to record each motor separately and compare its sound with a healthy reference.",
+    "built": "I built the sound-dampening enclosure, helped coordinate prototype tests and revised the desktop interface. I also helped write the team’s verification procedures.",
+    "orbit": "I built a Python simulation to choose when a spacecraft should fire two burns. In one test the spacecraft finished just 19 cm apart, moving at almost 12 m/s relative to each other.",
+    "stages": [
+      [
+        "Baseline",
+        "Let both spacecraft coast for one hour and measure their final separation and relative speed."
+      ],
+      [
+        "Optimization",
+        "Test 1,000 weight combinations for burn cost, separation and speed. Select four to validate."
+      ],
+      [
+        "Validation",
+        "Try seven starting states. The best weights met both rendezvous criteria in two cases."
+      ]
+    ],
+    "bench": "At U of T Humanoid Robotics, I got a simulated hand to follow my own hand through a camera."
+  },
+  "about": {
+    "title": "About Hasnain",
+    "intro": "I’m Hasnain Heryani, an Engineering Science student at the University of Toronto. I like the point in a project when I can finally put a prediction next to something I’ve measured.",
+    "raceTitle": "What I watch for at Le Mans",
+    "race": "The Ferrari 499P has my attention through a whole lap. I’m interested in how much grip the car can carry into a corner, what that costs on the straight, and how the hybrid system changes the choices available to the engineers. The sound is part of the appeal, too.",
+    "peopleTitle": "Away from the equations",
+    "people": "I also like making things other people can take part in. That’s how a wooden record player for incoming engineering students and a 22-character Lord of the Rings committee ended up in the same portfolio.",
+    "contact": "I’d be happy to talk about internships, undergraduate research or a project you’d like to build together."
+  },
+  "education": [
+    [
+      "University of Toronto",
+      "BASc in Engineering Science · PEY Co-op · expected 2030"
+    ],
+    [
+      "Maple High School",
+      "Secondary education"
+    ]
+  ],
+  "awards": [
+    [
+      "Outstanding Delegate · second place",
+      "CANMUN 2024 and UTMUN 2025"
+    ],
+    [
+      "Grade 11 Functions Award",
+      "Maple High School"
+    ],
+    [
+      "I4 Case Competition · first place",
+      "2024 · team award"
+    ]
+  ],
+  "skills": [
+    [
+      "Programming",
+      "Python, C, C++, MATLAB and React"
+    ],
+    [
+      "Analysis & perception",
+      "NumPy, SciPy, OpenCV, MediaPipe, PyTorch, TensorRT and NVIDIA DeepStream"
+    ],
+    [
+      "Development",
+      "FastAPI, Docker and Git"
+    ],
+    [
+      "Methods",
+      "Numerical optimization, signal analysis, computer vision, robotics, algorithms and data structures"
+    ]
+  ],
+  "urls": {
+    "poster": "https://drive.google.com/file/d/1nTEuo5PuWcyI0uEeWUgOcoHgKxfvqY5Z/view",
+    "audio": "https://drive.google.com/file/d/11ZSVpaguH0i4qrpecCrfmTKe3UB97wVH/view",
+    "drone": "https://github.com/Hasi-7/drone_motor_preflight_diagnostics_app_praxis",
+    "commits": "https://github.com/Hasi-7/drone_motor_preflight_diagnostics_app_praxis/commits?author=Hasi-7",
+    "orbit": "https://github.com/Hasi-7/Multiple_Impulse_Spacecraft_Rendezvous_Optimization",
+    "report": "https://github.com/Hasi-7/Multiple_Impulse_Spacecraft_Rendezvous_Optimization/blob/main/report_outline.pdf",
+    "roller": "https://drive.google.com/file/d/1yrITgSFh9R5tClaHmVfi-6g5UJb5xi8v/view",
+    "early": "https://github.com/Hasi-7/Personal_Portfolio/blob/main/StudentEngineerPortfolio.pdf",
+    "github": "https://github.com/Hasi-7",
+    "linkedin": "https://www.linkedin.com/in/muhammad-hasnain-heryani/",
+    "email": "mailto:hasnainheryani@gmail.com",
+    "cognitive": "https://devpost.com/software/null-aznup4",
+    "cgcode": "https://github.com/Hasi-7/CognitiveSense",
+    "lockin": "https://devpost.com/software/thegreatlockin",
+    "anon": "https://devpost.com/software/anonify-gojryz",
+    "anoncode": "https://github.com/Hasi-7/anonify",
+    "yaq": "https://github.com/Hasi-7/Yaqeen",
+    "pitch": "https://docs.google.com/presentation/d/19ZnwJW6KQI-Mzmhk4Y6lsWYeH7LExFxax_QEt7VpcEY/edit",
+    "formula": "https://github.com/Hasi-7/classifier_UTFR",
+    "autocomplete": "https://github.com/Hasi-7/ESC190_Autocomplete_Project1",
+    "gomoku": "https://github.com/Hasi-7/GomokuESC180Project2",
+    "gamify": "https://github.com/Hasi-7/gamify",
+    "semantic": "https://github.com/Hasi-7/ESC180_Project_3_synonyms_semantic_similarity",
+    "board": "https://chatgpt.com/library?file_id=libfile_7c95a15fcc988191b4a70d428310e168&account_id=personal",
+    "photos": "https://drive.google.com/drive/folders/16js5Y_APizhsgyzlLlUAqLLftqDme4i1"
+  }
+}

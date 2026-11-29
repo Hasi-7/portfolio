@@ -1,0 +1,127 @@
+{
+  "/": {
+    "file": "index.html",
+    "title": "Engineering portfolio",
+    "description": "Our partner at D.Vision Aerials held his drone to his ear before flying. Our Praxis II team turned that listening habit into a repeatable test for motor faults."
+  },
+  "/work/": {
+    "file": "work/index.html",
+    "title": "Work & experience",
+    "description": "Engineering, research, hackathons, professional experience, leadership and earlier work."
+  },
+  "/work/drone-motor-diagnostics/": {
+    "file": "work/drone-motor-diagnostics/index.html",
+    "title": "Drone motor diagnostics",
+    "description": "Our partner held his drone to his ear before flying. We built a bench test that compared the sound of each motor with a healthy reference."
+  },
+  "/work/spacecraft-rendezvous/": {
+    "file": "work/spacecraft-rendezvous/index.html",
+    "title": "Spacecraft rendezvous",
+    "description": "A spacecraft in my simulator finished 19 centimetres from its target while moving past it at almost 12 metres per second. Closing the gap solved only half the problem."
+  },
+  "/work/simulated-robotic-hand/": {
+    "file": "work/simulated-robotic-hand/index.html",
+    "title": "A robotic hand that follows mine",
+    "description": "I got a simulated robotic hand to follow my hand through a camera. Opening and closing my fingers gives me an immediate way to see what the controller thinks I did."
+  },
+  "/work/whiteboard-roller/": {
+    "file": "work/whiteboard-roller/index.html",
+    "title": "Whiteboard roller support",
+    "description": "A left-handed writer can drag a wrist through a line of fresh marker ink. Our team designed a wrist-mounted roller support for the Engineering Science common room."
+  },
+  "/work/structural-bridge/": {
+    "file": "work/structural-bridge/index.html",
+    "title": "Structural bridge design",
+    "description": "Our four-person team designed a model bridge within limits on materials, geometry and load. The physical bridge passed the required weight test."
+  },
+  "/work/cognitivesense/": {
+    "file": "work/cognitivesense/index.html",
+    "title": "CognitiveSense",
+    "description": "We built a smart-mirror prototype that responded to visible cues associated with fatigue and distraction. I led the Raspberry Pi implementation, from streaming camera input to the mirror display."
+  },
+  "/work/thegreatlockin/": {
+    "file": "work/thegreatlockin/index.html",
+    "title": "TheGreatLockIn",
+    "description": "We made a focus-planning app that places events into a weekly calendar. My part was making those events appear where the user expected them."
+  },
+  "/work/anonify/": {
+    "file": "work/anonify/index.html",
+    "title": "Anonify",
+    "description": "What happens when someone wants to attend an event without appearing in its photo gallery? Our team prototyped a way for attendees to opt out of identifiable event photos."
+  },
+  "/work/yaqeen/": {
+    "file": "work/yaqeen/index.html",
+    "title": "Yaqeen",
+    "description": "We built a tool for finding a scholar’s published Islamic rulings. The answer keeps its source attached, and the reader can compare where different scholars’ records address the same question."
+  },
+  "/work/i4-case-competition/": {
+    "file": "work/i4-case-competition/index.html",
+    "title": "I4 Case Competition",
+    "description": "Our team won first place with a proposed process for extracting helium-3 on the Moon. We compared design choices using helium yield per dollar."
+  },
+  "/work/useful-automation/": {
+    "file": "work/useful-automation/index.html",
+    "title": "Useful Automation",
+    "description": "I designed tests to help the team decide when a personal AI assistant could be trusted to act on a user’s behalf."
+  },
+  "/work/formula-racing/": {
+    "file": "work/formula-racing/index.html",
+    "title": "U of T Formula Racing",
+    "description": "I trained and evaluated classifiers for the driverless perception team. The most useful examples were often the ones the model got wrong."
+  },
+  "/work/white-sand/": {
+    "file": "work/white-sand/index.html",
+    "title": "White Sand SRL",
+    "description": "I tested DataDive, a market analysis and listing tool for Amazon sellers. A large part of my job was turning a user’s report into a defect a developer could reproduce."
+  },
+  "/work/grid-3pl/": {
+    "file": "work/grid-3pl/index.html",
+    "title": "Grid 3PL & Prep Services",
+    "description": "I tracked inventory and prepared shipments across ten Amazon seller accounts. Each spreadsheet entry had to correspond to goods we could locate, inspect and pack."
+  },
+  "/work/build-battle/": {
+    "file": "work/build-battle/index.html",
+    "title": "Frosh Week Build Battle",
+    "description": "We designed a wooden record-player build for incoming engineering students. A prototype was only the start. We also had to make the build teachable across three sessions."
+  },
+  "/work/shattered-fellowship/": {
+    "file": "work/shattered-fellowship/index.html",
+    "title": "The Shattered Fellowship",
+    "description": "How do you give 22 characters different powers and still give everyone a reason to act? I co-designed a Lord of the Rings crisis committee around that question."
+  },
+  "/work/maple-model-un/": {
+    "file": "work/maple-model-un/index.html",
+    "title": "Maple High School Model UN",
+    "description": "I worked on both sides of the conference, helping delegates register and running the fictional Wizarding World crisis committee."
+  },
+  "/work/intentions-for-infinity/": {
+    "file": "work/intentions-for-infinity/index.html",
+    "title": "Intentions for Infinity",
+    "description": "I helped organize school-wide events, food drives and fundraisers. The work often came down to making the day run when fewer volunteers arrived than expected."
+  },
+  "/work/programming-projects/": {
+    "file": "work/programming-projects/index.html",
+    "title": "Programming projects",
+    "description": "Five small programs gave me five different ways to frame a problem, from looking up the start of a word to finding a path through an image."
+  },
+  "/work/w11-rear-wing/": {
+    "file": "work/w11-rear-wing/index.html",
+    "title": "W11 rear-wing aerodynamics",
+    "description": "I used a simplified model of the 2020 Mercedes W11 rear wing to explore how changing its angle could affect drag and estimated straight-line speed at Sakhir."
+  },
+  "/about/": {
+    "file": "about/index.html",
+    "title": "About & contact",
+    "description": "I’m Hasnain Heryani, an Engineering Science student at the University of Toronto. I like the point in a project when I can finally put a prediction next to something I’ve measured."
+  },
+  "/resume/": {
+    "file": "resume/index.html",
+    "title": "Résumé",
+    "description": "Education, selected projects, experience, leadership, recognition and technical skills."
+  },
+  "/404.html": {
+    "file": "404.html",
+    "title": "Page not found",
+    "description": "Continue to the work index or the homepage."
+  }
+}
