@@ -6,7 +6,7 @@
       "title": "Drone motor diagnostics",
       "meta": "Praxis II · D.Vision Aerials",
       "summary": "Our partner held his drone to his ear before flying. We built a bench test that compared the sound of each motor with a healthy reference.",
-      "role": "I built the sound-dampening enclosure, helped coordinate the prototype tests, revised the desktop interface and helped write our verification procedures.",
+      "role": "I built the sound-dampening enclosure and the desktop interface. I also helped coordinate the prototype tests and write our verification procedures.",
       "sections": [
         [
           "Choosing what to test",
@@ -649,7 +649,7 @@
     "title": "Can you hear a motor fault?",
     "intro": "Our partner at D.Vision Aerials held his drone to his ear before flying. Our Praxis II team turned that listening habit into a repeatable test for motor faults.",
     "choice": "We compared four possible directions by cost, feasibility and what we could verify. We chose to record each motor separately and compare its sound with a healthy reference.",
-    "built": "I built the sound-dampening enclosure, helped coordinate prototype tests and revised the desktop interface. I also helped write the team’s verification procedures.",
+    "built": "I built the sound-dampening enclosure and the desktop interface. I also helped coordinate prototype tests and write the team’s verification procedures.",
     "orbit": "I built a Python simulation to choose when a spacecraft should fire two burns. In one test the spacecraft finished just 19 cm apart, moving at almost 12 m/s relative to each other.",
     "stages": [
       [

@@ -4,6 +4,10 @@
 
 Extract the entire ZIP, then open **index.html** in a browser. The 25 responsive pages, project figures and Motor 1 recording run from the extracted folder. External project materials require internet access. Open **handoff/frames/index.html** for the 50 full-length design frames and **handoff/Design-and-copy.md** for the full editorial and interaction brief. Each SVG can be dragged into Figma. The HTML is the reference for working interactions and precise reflow.
 
+## Publish with GitHub Pages
+
+In the GitHub repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The **Deploy portfolio to GitHub Pages** workflow runs on pushes to `main` and can also be run from the **Actions** tab. It publishes the public HTML and assets at **https://hasi-7.github.io/portfolio/**, excluding the handoff materials.
+
 ## Paste this into the build agent
 
 Build Hasnain Heryani’s personal engineering portfolio from this package. Start at index.html and follow the work index through all 20 entries. Use handoff/routes.json for routing, handoff/content.json for structured project copy and assets/portfolio.css for design tokens and responsive layouts. Each reference HTML page is authoritative for its hierarchy and final visible content. Preserve the approved Motor Test Bench homepage, the spacecraft baseline-to-validation sequence and CognitiveSense in the hackathon index. Use the supplied real images and audio, keep individual and team contributions distinct, and preserve work-in-progress and draft labels. Implement using the repository’s stack, accessible semantic HTML and direct-loadable routes. Verify internal navigation, keyboard access, audio controls, 320 px layouts and résumé printing. Return a working preview for review before publishing.

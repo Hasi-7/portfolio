@@ -52,7 +52,7 @@ We compared four possible directions by cost, feasibility and what we could veri
 
 #### What I built
 
-I built the sound-dampening enclosure, helped coordinate prototype tests and revised the desktop interface. I also helped write the team’s verification procedures.
+I built the sound-dampening enclosure and the desktop interface. I also helped coordinate prototype tests and write the team’s verification procedures.
 
 ### Spacecraft rendezvous
 
@@ -196,7 +196,7 @@ Our partner held his drone to his ear before flying. We built a bench test that 
 
 #### My contribution
 
-I built the sound-dampening enclosure, helped coordinate the prototype tests, revised the desktop interface and helped write our verification procedures.
+I built the sound-dampening enclosure and the desktop interface. I also helped coordinate the prototype tests and write our verification procedures.
 
 #### Choosing what to test
 
